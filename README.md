@@ -1,3 +1,5 @@
+![Ibrahim Yousaf — Engineer](./horizon.svg)
+
 ## Selected projects
 
 **[Packdelta](https://github.com/M-Ibrahim182/packdelta)**  

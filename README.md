@@ -2,6 +2,12 @@
 
 [Portfolio](https://mibrahim.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ibrahim-yousaf-139200332/) · [Email](mailto:m.ibrahimyousaf182@gmail.com)
 
+## [GitOrbit](https://github.com/M-Ibrahim182/GitOrbit)
+
+Explore public GitHub repositories as 3D solar systems. Find large folders, search file paths and follow local JavaScript imports.
+
+[Launch GitOrbit](https://mibrahim.netlify.app/gitorbit/) · [Explore the Express library](https://mibrahim.netlify.app/gitorbit/?path=lib)
+
 ## [Packdelta](https://github.com/M-Ibrahim182/packdelta)
 
 Compare two APK, AAB or ZIP files and see which files changed the most. Run it locally or get a size report on each pull request.

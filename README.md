@@ -19,3 +19,7 @@ Explore public GitHub repositories as 3D solar systems. Find large folders, sear
 Compare two APK, AAB or ZIP files and see which files changed the most. Run it locally or get a size report on each pull request.
 
 [Try the demo](https://mibrahim.netlify.app/report.html) · [Example PR comment](https://github.com/M-Ibrahim182/packdelta/pull/1#issuecomment-8104022482) · [Download](https://github.com/M-Ibrahim182/packdelta/releases/latest)
+
+## GitHub activity
+
+![GitHub contributions over the past year, active days, last 30 days and weekly totals](./activity.svg)
